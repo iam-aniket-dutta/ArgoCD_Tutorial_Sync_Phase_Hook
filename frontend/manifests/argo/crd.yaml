@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/iam-aniket-dutta/ArgoCD_Project_Deploy_Two_Tier_Using_Custom_AppProject.git
+    repoURL: https://github.com/iam-aniket-dutta/ArgoCD_Tutorial_Sync_Phase_Hook.git
     targetRevision: HEAD
     path: frontend/manifests/deployment
   destination:
